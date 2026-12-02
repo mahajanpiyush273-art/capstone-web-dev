@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savora — Fresh Local Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4.0">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="brand-group">
+        <a href="#" class="brand-logo" aria-label="Savora Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 14h18"/>
+              <path d="M5 14a7 7 0 0 1 14 0"/>
+              <path d="M12 4v3"/>
+              <path d="M6 18h12"/>
+            </svg>
+          </span>
+          <span>Savora</span>
+        </a>
+        <div class="location-picker">
+          <span aria-hidden="true">📍</span>
+          <span>Delivering to</span>
+          <strong>Riverside District ▾</strong>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#categories">Cravings</a></li>
+          <li><a href="#featured">Curated</a></li>
+          <li><a href="#offers">Deals</a></li>
+          <li><a href="#restaurants">Kitchens</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Newsletter</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline">Sign In</button>
+        <button type="button" class="btn btn-primary">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">🌿 Freshly Plated • 25-Min Express</span>
+          <h1 class="hero-title">Crafted meals from local kitchens, straight to your table</h1>
+          <p class="hero-subtitle">Discover neighborhood favorites, wood-fired classics, and chef-made bowls delivered piping hot without the wait.</p>
+          
+          <form class="hero-search-form" action="#restaurants">
+            <input type="text" placeholder="Enter your street or neighborhood..." aria-label="Delivery location" required>
+            <select aria-label="Food category">
+              <option value="all">All Cuisines</option>
+              <option value="pizza">Artisan Pizza</option>
+              <option value="burger">Craft Burgers</option>
+              <option value="biryani">Spiced Biryani</option>
+              <option value="sushi">Fresh Sushi</option>
+              <option value="ramen">Hot Ramen</option>
+              <option value="dessert">Bakery &amp; Sweets</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Find Food</button>
+          </form>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>3,200+</strong>
+              <span>Local Kitchens</span>
+            </div>
+            <div class="stat-item">
+              <strong>25 Mins</strong>
+              <span>Avg Arrival</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9 ★</strong>
+              <span>Customer Score</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img src="images/hero-feast.jpg" alt="Sunlit table spread with wood-fired pizza, burger, poke bowl, and tacos" class="hero-img">
+            <div class="hero-floating-tag">
+              <span class="dot-live" aria-hidden="true"></span>
+              <span><strong>2,400+</strong> fresh orders today</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pick Your Craving</span>
+          <h2 class="section-title">Explore by Category</h2>
+          <p class="section-subtitle">Handpicked dishes across every craving and cuisine</p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-pizza-new.jpg" alt="Wood-fired pizza" class="category-img" loading="lazy">
+            <h3 class="category-name">🍕 Pizza</h3>
+            <span class="category-count">110+ Kitchens</span>
+          </a>
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-burger-new.jpg" alt="Craft burger" class="category-img" loading="lazy">
+            <h3 class="category-name">🍔 Burgers</h3>
+            <span class="category-count">95+ Kitchens</span>
+          </a>
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-sushi-new.jpg" alt="Fresh sushi rolls" class="category-img" loading="lazy">
+            <h3 class="category-name">🍣 Sushi</h3>
+            <span class="category-count">50+ Kitchens</span>
+          </a>
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-biryani-new.jpg" alt="Saffron biryani" class="category-img" loading="lazy">
+            <h3 class="category-name">🍲 Biryani</h3>
+            <span class="category-count">80+ Kitchens</span>
+          </a>
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-ramen-new.jpg" alt="Steaming ramen bowl" class="category-img" loading="lazy">
+            <h3 class="category-name">🍜 Ramen</h3>
+            <span class="category-count">65+ Kitchens</span>
+          </a>
+          <a href="#restaurants" class="category-card">
+            <img src="images/cat-dessert-new.jpg" alt="Chocolate raspberry cake" class="category-img" loading="lazy">
+            <h3 class="category-name">🍰 Desserts</h3>
+            <span class="category-count">70+ Kitchens</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Chef Spotlights</span>
+          <h2 class="section-title">Curated Kitchens Near You</h2>
+          <p class="section-subtitle">Highest-rated local spots loved for consistency and flavor</p>
+        </div>
+
+        <div class="horizontal-slider">
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-napoli.jpg" alt="Forno Napoli wood-fired margherita pizza" loading="lazy">
+              <span class="card-badge">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Forno Napoli</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Italian • Neapolitan Pizza</p>
+              <div class="card-meta">
+                <span>⏱️ 22 mins</span>
+                <span>📍 1.2 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-smash.jpg" alt="Smash & Brioche double cheeseburger with fries" loading="lazy">
+              <span class="card-badge">FREE FRIES</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Smash &amp; Brioche</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="card-cuisine">American • Smashed Burgers</p>
+              <div class="card-meta">
+                <span>⏱️ 18 mins</span>
+                <span>📍 1.8 km</span>
+                <span>$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-omakase.jpg" alt="Kibo Omakase fresh salmon and tuna nigiri platter" loading="lazy">
+              <span class="card-badge">Chef's Pick</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Kibo Omakase</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Japanese • Nigiri &amp; Rolls</p>
+              <div class="card-meta">
+                <span>⏱️ 30 mins</span>
+                <span>📍 2.9 km</span>
+                <span>$$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-masala.jpg" alt="Copper Handi saffron chicken biryani with raita" loading="lazy">
+              <span class="card-badge">$5 OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Copper Handi</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="card-cuisine">Indian • Dum Biryani &amp; Kebabs</p>
+              <div class="card-meta">
+                <span>⏱️ 28 mins</span>
+                <span>📍 2.4 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/feat-patisserie.jpg" alt="Crumb & Roast butter croissants, berry tarts, and espresso" loading="lazy">
+              <span class="card-badge">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Crumb &amp; Roast</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Patisserie • Croissants &amp; Coffee</p>
+              <div class="card-meta">
+                <span>⏱️ 15 mins</span>
+                <span>📍 0.8 km</span>
+                <span>$$</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="offers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Weekly Perks</span>
+          <h2 class="section-title">Fresh Savings &amp; Bundles</h2>
+          <p class="section-subtitle">Unlock exclusive neighborhood discounts on your next meal</p>
+        </div>
+
+        <div class="promo-grid">
+          <div class="promo-card promo-1">
+            <span class="promo-tag">Welcome Gift</span>
+            <h3>Take 30% OFF your very first Savora order</h3>
+            <p>Apply code: <strong>SAVORA30</strong> at checkout</p>
+            <button type="button" class="btn btn-sm promo-btn promo-btn-1">Claim 30% Off</button>
+          </div>
+          <div class="promo-card promo-2">
+            <span class="promo-tag">Zero Fee</span>
+            <h3>Free express delivery on baskets over $18</h3>
+            <p>Applied automatically across all partner kitchens</p>
+            <button type="button" class="btn btn-sm promo-btn promo-btn-2">Browse Menu</button>
+          </div>
+          <div class="promo-card promo-3">
+            <span class="promo-tag">Weekend Feast</span>
+            <h3>2-for-1 on craft burgers &amp; street tacos</h3>
+            <p>Valid Friday to Sunday after 5 PM</p>
+            <button type="button" class="btn btn-sm promo-btn promo-btn-3">See Bundles</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="restaurants">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Open Now</span>
+          <h2 class="section-title">Local Kitchens Delivering Now</h2>
+          <p class="section-subtitle">Hot, made-to-order favorites ready for doorstep delivery</p>
+        </div>
+
+        <aside class="filters-bar" aria-label="Restaurant quick filters">
+          <div class="filter-chips">
+            <strong>Quick Filter:</strong>
+            <button class="chip active" type="button">All Kitchens</button>
+            <button class="chip" type="button">Under 25 Mins</button>
+            <button class="chip" type="button">Rated 4.7+</button>
+            <button class="chip" type="button">Free Delivery</button>
+            <button class="chip" type="button">Plant-Forward</button>
+            <button class="chip" type="button">Under $15</button>
+          </div>
+        </aside>
+
+        <div class="restaurants-grid">
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-brickoven.jpg" alt="Hearth & Crust wild mushroom and arugula pizza" loading="lazy">
+              <span class="card-badge">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Hearth &amp; Crust</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="card-cuisine">Wood-Fired Pizzas, Truffle Flatbreads</p>
+              <div class="card-meta">
+                <span>⏱️ 24 mins • 1.6 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-grillhouse-new.jpg" alt="Iron Grillhouse smoky bacon cheeseburger and fries" loading="lazy">
+              <span class="card-badge">2 FOR 1</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Iron Grillhouse</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="card-cuisine">Brioche Burgers, Seasoned Fries</p>
+              <div class="card-meta">
+                <span>⏱️ 20 mins • 1.9 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-poke-new.jpg" alt="Pacific Poke Co. fresh salmon avocado edamame bowl" loading="lazy">
+              <span class="card-badge">$4 OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Pacific Poke Co.</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Fresh Salmon Bowls, Seaweed Salad</p>
+              <div class="card-meta">
+                <span>⏱️ 22 mins • 2.1 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-taqueria-new.jpg" alt="Verde Taqueria three street tacos with lime and radish" loading="lazy">
+              <span class="card-badge">FREE DELIVERY</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Verde Taqueria</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="card-cuisine">Street Tacos, Guacamole, Elote</p>
+              <div class="card-meta">
+                <span>⏱️ 19 mins • 1.4 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-wokbox.jpg" alt="Umami Wok sesame chili udon noodles with crispy tofu" loading="lazy">
+              <span class="card-badge">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Umami Wok</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="card-cuisine">Sesame Udon, Crispy Tofu, Dumplings</p>
+              <div class="card-meta">
+                <span>⏱️ 26 mins • 2.5 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/rest-gelato.jpg" alt="Dolce Studio pistachio tiramisu and berry cheesecake" loading="lazy">
+              <span class="card-badge">10% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="card-title">Dolce Studio</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="card-cuisine">Pistachio Tiramisu, Berry Cheesecake</p>
+              <div class="card-meta">
+                <span>⏱️ 16 mins • 1.1 km</span>
+                <button type="button" class="btn btn-sm btn-primary">Order Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why-savora">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">The Savora Standard</span>
+          <h2 class="section-title">Why Locals Order with Savora</h2>
+          <p class="section-subtitle">Thoughtfully built from kitchen prep to your front door</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-box">
+            <span class="trust-step">01</span>
+            <span class="trust-icon" aria-hidden="true">⚡</span>
+            <h3>25-Min Dispatch</h3>
+            <p>Smart neighborhood routing gets meals to you while still steaming.</p>
+          </div>
+          <div class="trust-box">
+            <span class="trust-step">02</span>
+            <span class="trust-icon" aria-hidden="true">🌿</span>
+            <h3>Kitchen-Fresh Prep</h3>
+            <p>Every dish is cooked to order using vetted local ingredients.</p>
+          </div>
+          <div class="trust-box">
+            <span class="trust-step">03</span>
+            <span class="trust-icon" aria-hidden="true">🛡️</span>
+            <h3>Tamper-Sealed</h3>
+            <p>Eco-friendly, insulated containers keep crisp food crisp.</p>
+          </div>
+          <div class="trust-box">
+            <span class="trust-step">04</span>
+            <span class="trust-icon" aria-hidden="true">🏷️</span>
+            <h3>Transparent Deals</h3>
+            <p>No surprise checkout markups — just honest neighborhood perks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Community Love</span>
+          <h2 class="section-title">What Neighbors Are Saying</h2>
+          <p class="section-subtitle">Real stories from daily diners across Riverside District</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testi-card">
+            <span class="testi-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>"Savora completely changed weeknight dinners for us. The pizza crust actually arrives blistered and crisp!"</p>
+            <div class="testi-user">
+              <img src="images/avatar-1.jpg" alt="Elena R." loading="lazy">
+              <div>
+                <strong>Elena R.</strong>
+                <span>Weekly Subscriber</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <span class="testi-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>"Love discovering independent kitchens here. Copper Handi and Verde Taqueria have become our weekend staples."</p>
+            <div class="testi-user">
+              <img src="images/avatar-2.jpg" alt="Marcus T." loading="lazy">
+              <div>
+                <strong>Marcus T.</strong>
+                <span>Riverside Local</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <span class="testi-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>"Zero hidden fees, super clean packaging, and support responds in under a minute if anything needs adjusting."</p>
+            <div class="testi-user">
+              <img src="images/avatar-3.jpg" alt="Ananya K." loading="lazy">
+              <div>
+                <strong>Ananya K.</strong>
+                <span>Verified Diner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-copy">
+            <span class="contact-pill">Weekly Drops</span>
+            <h2>Get Secret Menus &amp; Fresh Promo Codes</h2>
+            <p>Join 18,000+ local food lovers receiving curated kitchen openings and subscriber-only discounts every Thursday.</p>
+          </div>
+          <form class="contact-form" action="#">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+            <button type="submit" class="btn btn-accent">Join the Table</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h3 class="footer-brand">🌿 Savora</h3>
+        <p class="footer-desc">Connecting neighborhoods with independent kitchens, artisan bakeries, and chef-led meals delivered warm to your door.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <span>About Savora</span>
+        <span>Partner Kitchens</span>
+        <span>Careers</span>
+        <span>Journal</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <span>Help Center</span>
+        <span>Delivery Zones</span>
+        <span>Order Tracking</span>
+        <span>FAQs</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <span>Privacy Policy</span>
+        <span>Terms of Use</span>
+        <span>Cookie Notice</span>
+        <span>Food Safety</span>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <p>&copy; 2026 Savora Delivery Co. Crafted fresh daily.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
